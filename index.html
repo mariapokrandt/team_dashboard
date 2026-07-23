@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Portfolio – Transformation Advisory</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="brand-wrap">
+      <img id="brand-logo" class="brand-logo" alt="Exxeta Logo" />
+      <div class="brand-text">
+        <p class="eyebrow">Transformation Advisory</p>
+        <h1>Team Portfolio</h1>
+      </div>
+    </div>
+    <div class="header-meta">
+      <p id="meta-version">v1</p>
+      <p id="meta-generated">Datenstand</p>
+    </div>
+  </header>
+
+  <nav class="tab-nav" aria-label="Hauptnavigation">
+    <button class="tab-btn active" data-tab="overview">Team-Übersicht</button>
+    <button class="tab-btn" data-tab="target-picture">Target-Picture</button>
+    <button class="tab-btn" data-tab="skills">Skill-Matrix</button>
+    <button class="tab-btn" data-tab="profiles">Profile</button>
+    <button class="tab-btn" data-tab="projects">Projekte</button>
+  </nav>
+
+  <main>
+    <section id="tab-overview" class="tab-panel active" aria-labelledby="Team-Übersicht">
+      <div class="hero-grid">
+        <article class="hero-card">
+          <div class="hero-copy">
+            <p class="kicker">Transformationsfokus</p>
+            <h2>Delivery in laufenden Transformationen</h2>
+            <p>
+              Das Dashboard zeigt Teamstärken, Ansprechpartner und Einsatzfelder der Unit.
+              Fokus sind People, Process und Platform auf den Foundations AI Tools &amp; Knowhow
+              sowie Business Development.
+            </p>
+            <div class="hero-search">
+              <label for="overview-search">Ansprechpartner finden</label>
+              <input id="overview-search" type="search" placeholder="Name, Skill, Projekt oder Kunde" />
+              <div id="overview-search-results" class="search-results"></div>
+            </div>
+          </div>
+          <img id="illu-overview" class="hero-illu" alt="Illustration Team" />
+        </article>
+        <article class="group-card">
+          <img id="group-photo" alt="Gruppenfoto Team" />
+        </article>
+      </div>
+
+      <section class="stats-grid" id="overview-stats">
+        <article class="stat-card" id="card-team"></article>
+        <article class="stat-card" id="card-projects-total"></article>
+        <article class="stat-card" id="card-projects-active"></article>
+        <article class="stat-card" id="card-projects-archived"></article>
+        <article class="stat-card" id="card-skills-block"></article>
+      </section>
+
+      <section class="building-blocks card">
+        <div class="section-head">
+          <h3>Target Picture: Bausteine der Unit</h3>
+          <p>People, Process, Platform als Säulen – aufgebaut auf zwei Foundations.</p>
+        </div>
+        <div class="pillar-grid" id="pillar-grid"></div>
+        <div class="foundation-base" id="foundation-base"></div>
+      </section>
+
+      <section class="segment-cluster-wrap">
+        <article class="card">
+          <div class="section-head">
+            <h3>Segmente &amp; Cluster (aktiv)</h3>
+            <p>Projektzuordnung nach Kunden-/Projektnamen-Matching.</p>
+          </div>
+          <div id="segments-active" class="segment-list"></div>
+        </article>
+        <article class="card">
+          <div class="section-head">
+            <h3>Top Team-Skills</h3>
+            <p>Kumulierte Skills aus den Teamprofilen.</p>
+          </div>
+          <div id="top-skills" class="chips-wrap"></div>
+        </article>
+      </section>
+    </section>
+
+    <section id="tab-target-picture" class="tab-panel" aria-labelledby="Target-Picture">
+      <div class="section-head section-inline target-inline">
+        <div>
+          <h2>Target-Picture</h2>
+          <p>
+            USP ist Transformation Delivery: People, Process und Platform als drei Säulen,
+            aufgebaut auf AI Capability und Business Development.
+          </p>
+        </div>
+        <img id="illu-target-picture" class="section-illu" alt="Illustration Target Picture" />
+      </div>
+
+      <section class="target-picture-wrap" id="target-picture-board"></section>
+
+      <section class="target-mapping-wrap card">
+        <div class="section-head">
+          <h3>Team und Projekte</h3>
+          <p>
+            Die Zuordnungen basieren auf Teamprofilen und Projektreferenzen in den fünf Bausteinen.
+          </p>
+        </div>
+        <div id="target-mapping-grid" class="target-mapping-grid"></div>
+      </section>
+    </section>
+
+    <section id="tab-skills" class="tab-panel" aria-labelledby="Skill-Matrix">
+      <div class="section-head section-inline">
+        <div>
+          <h2>Skill-Matrix</h2>
+          <p>Klicke auf einen Namen, um das Profil rechts im Drawer zu öffnen.</p>
+        </div>
+        <img id="illu-matrix" class="section-illu" alt="Illustration Skill Matrix" />
+      </div>
+
+      <div class="toolbar card">
+        <label for="skill-search">Skills durchsuchen</label>
+        <input id="skill-search" type="search" placeholder="z. B. change-management, bpmn, agentic-ai" />
+      </div>
+
+      <div class="matrix-wrap" id="skills-matrix"></div>
+    </section>
+
+    <section id="tab-profiles" class="tab-panel" aria-labelledby="Profile">
+      <div class="section-head section-inline">
+        <div>
+          <h2>Profile</h2>
+          <p>Teammitglieder mit Stärken, Projekten und Kontakt.</p>
+        </div>
+        <img id="illu-profiles" class="section-illu" alt="Illustration Profile" />
+      </div>
+
+      <div class="toolbar card toolbar-grid">
+        <div>
+          <label for="profile-search">Suche</label>
+          <input id="profile-search" type="search" placeholder="Name, Rolle, Skill" />
+        </div>
+        <div>
+          <label for="profile-segment-filter">Segment</label>
+          <select id="profile-segment-filter">
+            <option value="all">Alle Segmente</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="profile-grid" class="profile-grid"></div>
+    </section>
+
+    <section id="tab-projects" class="tab-panel" aria-labelledby="Projekte">
+      <div class="section-head section-inline">
+        <div>
+          <h2>Projekte</h2>
+          <p>Mit Umschalter für aktiv/archiviert und Segmentmodus aktiv/vollständig.</p>
+        </div>
+        <img id="illu-projects" class="section-illu" alt="Illustration Projekte" />
+      </div>
+
+      <div class="toolbar card toolbar-grid projects-toolbar">
+        <div>
+          <label for="project-search">Suche</label>
+          <input id="project-search" type="search" placeholder="Projekt, Kunde, Tag" />
+        </div>
+        <div>
+          <label>Status</label>
+          <div class="toggle-row">
+            <button id="project-status-aktiv" class="toggle-btn active" data-status="aktiv">Aktiv</button>
+            <button id="project-status-archiviert" class="toggle-btn" data-status="archiviert">Archiviert</button>
+            <button id="project-status-alle" class="toggle-btn" data-status="all">Alle</button>
+          </div>
+        </div>
+        <div>
+          <label>Segmentmodus</label>
+          <div class="toggle-row">
+            <button id="segment-mode-active" class="toggle-btn active" data-mode="active">Aktiv</button>
+            <button id="segment-mode-full" class="toggle-btn" data-mode="full">Vollständig</button>
+          </div>
+        </div>
+        <div>
+          <label for="project-segment-filter">Segment</label>
+          <select id="project-segment-filter">
+            <option value="all">Alle Segmente</option>
+          </select>
+        </div>
+        <div>
+          <label for="project-cluster-filter">Cluster</label>
+          <select id="project-cluster-filter">
+            <option value="all">Alle Cluster</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+  </main>
+
+  <aside id="profile-drawer" class="profile-drawer" aria-hidden="true">
+    <button id="drawer-close" class="drawer-close" aria-label="Schliessen">X</button>
+    <div id="drawer-content"></div>
+  </aside>
+
+  <a
+    id="feedback-fab"
+    class="feedback-fab"
+    href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=oFmBM4_dr0WWcvqqVLxrJAH4Q5VWZVlHoUfztLm9JPFURTk0SzUyTlI4VUwwNTg4VUpNNENRQUtGQS4u"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Feedback geben"
+  >
+    Feedback geben
+  </a>
+
+  <script src="data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
