@@ -1,35 +1,35 @@
 window.__TEAM_PORTFOLIO_DATA = {
   "meta": {
-    "version": "shareable",
-    "generatedAt": "2026-07-17T14:13:35.196Z",
+    "version": "v11",
+    "generatedAt": "2026-07-30T15:37:17.334Z",
     "teamName": "Transformation Advisory",
     "dashboardTitle": "Team Portfolio"
   },
   "assets": {
-    "logo": "./assets/logo_exxeta.svg",
-    "superSign": "./assets/superzeichen_exxeta.svg",
-    "groupPhoto": "./assets/gruppenfoto.png",
+    "logo": "./assets_v3/logo_exxeta.svg",
+    "superSign": "./assets_v3/superzeichen_exxeta.svg",
+    "groupPhoto": "./assets_v3/gruppenfoto.png",
     "illustrations": {
-      "overview": "./assets/illu_team.png",
-      "matrix": "./assets/illu_dominos_exxeta.png",
-      "profiles": "./assets/illu_uniqueness_exxeta.png",
-      "projects": "./assets/illu_plan.png",
-      "people": "./assets/icon_people.svg",
-      "process": "./assets/icon_process.svg",
-      "platform": "./assets/icon_platform.svg",
-      "aiToolsKnowhow": "./assets/icon_knowhow.svg",
-      "businessDevelopment": "./assets/icon_business.svg",
-      "overviewAccent": "./assets/illu_leading_digital_change.png",
-      "profileAccent": "./assets/illu_loupe.png",
-      "skillAccent": "./assets/illu_lamp.png",
-      "projectAccent": "./assets/illu_strategy.png"
+      "overview": "./assets_v3/illu_team.png",
+      "matrix": "./assets_v3/illu_dominos_exxeta.png",
+      "profiles": "./assets_v3/illu_uniqueness_exxeta.png",
+      "projects": "./assets_v3/illu_plan.png",
+      "people": "./assets_v3/icon_people.svg",
+      "process": "./assets_v3/icon_process.svg",
+      "platform": "./assets_v3/icon_platform.svg",
+      "aiToolsKnowhow": "./assets_v3/icon_knowhow.svg",
+      "businessDevelopment": "./assets_v3/icon_business.svg",
+      "overviewAccent": "./assets_v3/illu_leading_digital_change.png",
+      "profileAccent": "./assets_v3/illu_loupe.png",
+      "skillAccent": "./assets_v3/illu_lamp.png",
+      "projectAccent": "./assets_v3/illu_strategy.png"
     }
   },
   "foundations": [
     {
       "id": "aiToolsKnowhow",
       "label": "AI Tools & Knowhow",
-      "illustration": "./assets/icon_knowhow.svg",
+      "illustration": "./assets_v1/icon_knowhow.svg",
       "points": [
         "Interne Effizienzsteigerung",
         "KI-Enabling",
@@ -40,7 +40,7 @@ window.__TEAM_PORTFOLIO_DATA = {
     {
       "id": "businessDevelopment",
       "label": "Business Development",
-      "illustration": "./assets/icon_business.svg",
+      "illustration": "./assets_v1/icon_business.svg",
       "points": [
         "Folgegeschäft",
         "Cross-Selling",
@@ -53,7 +53,7 @@ window.__TEAM_PORTFOLIO_DATA = {
     {
       "id": "people",
       "label": "People",
-      "illustration": "./assets/icon_people.svg",
+      "illustration": "./assets_v1/icon_people.svg",
       "points": [
         "Coaching",
         "Enablement",
@@ -64,7 +64,7 @@ window.__TEAM_PORTFOLIO_DATA = {
     {
       "id": "process",
       "label": "Process",
-      "illustration": "./assets/icon_process.svg",
+      "illustration": "./assets_v1/icon_process.svg",
       "points": [
         "End-to-End Analyse",
         "Evaluation",
@@ -75,7 +75,7 @@ window.__TEAM_PORTFOLIO_DATA = {
     {
       "id": "platform",
       "label": "Platform",
-      "illustration": "./assets/icon_platform.svg",
+      "illustration": "./assets_v1/icon_platform.svg",
       "points": [
         "Governance-Strukturen",
         "Portfoliomanagement",
@@ -310,30 +310,64 @@ window.__TEAM_PORTFOLIO_DATA = {
     {
       "id": "jonas-koplin",
       "name": "Jonas Köplin",
-      "role": "Consultant",
+      "role": "Consultant Transformation Management",
       "team": "Transformation Advisory",
-      "location": "",
-      "languages": [],
-      "skills": [],
+      "location": "Hamburg",
+      "languages": [
+        "de",
+        "en"
+      ],
+      "skills": [
+        "transformation-enablement",
+        "anforderungsanalyse",
+        "kommunikationskonzepte",
+        "workshop-facilitation",
+        "change",
+        "requirements-engineering",
+        "agile-coaching",
+        "bpmn",
+        "projektmanagement",
+        "scrum",
+        "change-management",
+        "coaching",
+        "moderation",
+        "okr"
+      ],
       "interests": [],
       "availability": "",
-      "contact": "",
-      "lastUpdated": "",
+      "contact": "jonas.koeplin@exxeta.com",
+      "lastUpdated": "2026-07-30",
       "summary": "Jonas Köplin",
       "imagePath": "./assets/profiles/Jonas_Koeplin_Dungeon.png",
       "projectIds": [
+        "agile-transformation-ista-agile-team-coaching-2023-2024",
+        "aufbau-isms-informationssicherheitsmanagementsystem-marketingunternehmen",
         "deka-tom-dcc-data-governance",
-        "prozessautomatisierung-via-ki-analysephase"
+        "digitale-transformation-organisations-und-projektmanagement-energy",
+        "digitale-transformation-software-support-change-management-energy",
+        "dokumentenmanagement-automotive",
+        "informationssicherheitsprodukte-product-owner",
+        "ki-transformation-konzeptphase-energy",
+        "pmo-pm-it-infrastruktur-einfuhrung-agiler-arbeitsweisen-stadtwerke-leipzig",
+        "prozessautomatisierung-via-ki-analysephase",
+        "requirements-engineering-agile-coaching-automotive",
+        "skalierung-it-infrastruktur-pm-requirements-engineering-automotive"
       ],
-      "activeProjectCount": 1,
-      "topSkills": [],
+      "activeProjectCount": 2,
+      "topSkills": [
+        "transformation-enablement",
+        "anforderungsanalyse",
+        "kommunikationskonzepte",
+        "workshop-facilitation",
+        "change"
+      ],
       "pillars": {
-        "people": 71,
-        "process": 51,
-        "platform": 19
+        "people": 80,
+        "process": 90,
+        "platform": 16
       },
       "foundations": {
-        "aiToolsKnowhow": 24,
+        "aiToolsKnowhow": 28,
         "businessDevelopment": 0
       }
     },
@@ -1272,6 +1306,76 @@ window.__TEAM_PORTFOLIO_DATA = {
       }
     },
     {
+      "id": "agile-transformation-ista-agile-team-coaching-2023-2024",
+      "name": "Agile Transformation Ista – Agile Team Coaching (2023/2024)",
+      "status": "archiviert",
+      "client": "ista",
+      "start": "2023-11",
+      "end": "2024-03",
+      "confidentiality": "intern",
+      "tags": [
+        "agile-transformation",
+        "agile-coaching",
+        "scrum",
+        "okr",
+        "energy"
+      ],
+      "description": "# Agile Transformation Ista – Agile Team Coaching (2023/2024)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "jira",
+        "confluence",
+        "ms365",
+        "miro"
+      ],
+      "frameworksUsed": [
+        "scrum",
+        "okr",
+        "kpi"
+      ],
+      "pillars": {
+        "people": 20,
+        "process": 23,
+        "platform": 12
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [
+          {
+            "segment": "Energy",
+            "cluster": "Energy",
+            "customer": "ista",
+            "customerNorm": "ista"
+          }
+        ],
+        "full": [
+          {
+            "segment": "Energy",
+            "cluster": "Energy",
+            "customer": "ista",
+            "customerNorm": "ista"
+          }
+        ]
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Energy",
+          "cluster": "Energy",
+          "customer": "ista"
+        },
+        "full": {
+          "segment": "Energy",
+          "cluster": "Energy",
+          "customer": "ista"
+        }
+      }
+    },
+    {
       "id": "agile-transformation-zur-innovationsforderung-oediv",
       "name": "Agile Transformation zur Innovationsförderung – OEDIV",
       "status": "archiviert",
@@ -1763,6 +1867,56 @@ window.__TEAM_PORTFOLIO_DATA = {
           "segment": "Automotive",
           "cluster": "Mobility 1",
           "customer": "CARIAD SE"
+        }
+      }
+    },
+    {
+      "id": "aufbau-isms-informationssicherheitsmanagementsystem-marketingunternehmen",
+      "name": "Aufbau ISMS – Informationssicherheitsmanagementsystem (Marketingunternehmen)",
+      "status": "archiviert",
+      "client": "Internationales Marketingunternehmen (anonym)",
+      "start": "2022-08",
+      "end": "2023-01",
+      "confidentiality": "intern",
+      "tags": [
+        "informationssicherheit",
+        "isms",
+        "iso-27001",
+        "projektmanagement"
+      ],
+      "description": "# Aufbau ISMS – Informationssicherheitsmanagementsystem (Marketingunternehmen)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365"
+      ],
+      "frameworksUsed": [
+        "iso-27001"
+      ],
+      "pillars": {
+        "people": 1,
+        "process": 2,
+        "platform": 1
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
         }
       }
     },
@@ -2581,7 +2735,7 @@ window.__TEAM_PORTFOLIO_DATA = {
       "description": "# Celonis Value Architect (intern)",
       "people": [],
       "toolsUsed": [
-        "celonis_dt.md"
+        "../celonis_dt.md"
       ],
       "frameworksUsed": [],
       "pillars": {
@@ -3125,6 +3279,119 @@ window.__TEAM_PORTFOLIO_DATA = {
       }
     },
     {
+      "id": "digitale-transformation-organisations-und-projektmanagement-energy",
+      "name": "Digitale Transformation – Organisations- und Projektmanagement (Energy)",
+      "status": "archiviert",
+      "client": "Energy (anonym)",
+      "start": "2023-05",
+      "end": "2023-11",
+      "confidentiality": "intern",
+      "tags": [
+        "digitale-transformation",
+        "projektmanagement",
+        "erp",
+        "crm",
+        "change-management",
+        "energy"
+      ],
+      "description": "# Digitale Transformation – Organisations- und Projektmanagement (Energy)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365",
+        "notion",
+        "lucidchart",
+        "miro"
+      ],
+      "frameworksUsed": [],
+      "pillars": {
+        "people": 3,
+        "process": 3,
+        "platform": 1
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        }
+      }
+    },
+    {
+      "id": "digitale-transformation-software-support-change-management-energy",
+      "name": "Digitale Transformation – Software-Support & Change Management (Energy)",
+      "status": "archiviert",
+      "client": "Energy – Finanzabteilung (anonym)",
+      "start": "2023-01",
+      "end": "2023-07",
+      "confidentiality": "intern",
+      "tags": [
+        "digitale-transformation",
+        "software-support",
+        "change-management",
+        "enablement",
+        "energy",
+        "erp"
+      ],
+      "description": "# Digitale Transformation – Software-Support & Change Management (Energy)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "dynamics-365-business-central",
+        "ms365",
+        "notion",
+        "lucidchart"
+      ],
+      "frameworksUsed": [],
+      "pillars": {
+        "people": 16,
+        "process": 2,
+        "platform": 2
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": [
+          {
+            "segment": "New Markets",
+            "cluster": "Opportunity Markets",
+            "customer": "Software & Support Media GmbH",
+            "customerNorm": "software & support media gmbh"
+          }
+        ]
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "New Markets",
+          "cluster": "Opportunity Markets",
+          "customer": "Software & Support Media GmbH"
+        }
+      }
+    },
+    {
       "id": "dms-einfuhrung-wealth-management",
       "name": "DMS-Einführung Wealth Management",
       "status": "archiviert",
@@ -3151,6 +3418,55 @@ window.__TEAM_PORTFOLIO_DATA = {
       "pillars": {
         "people": 1,
         "process": 3,
+        "platform": 1
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        }
+      }
+    },
+    {
+      "id": "dokumentenmanagement-automotive",
+      "name": "Dokumentenmanagement Automotive",
+      "status": "archiviert",
+      "client": "Automotive (anonym)",
+      "start": "2024-06",
+      "end": "2025-04",
+      "confidentiality": "intern",
+      "tags": [
+        "dokumentenmanagement",
+        "automotive",
+        "stakeholder-management"
+      ],
+      "description": "# Dokumentenmanagement Automotive",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365",
+        "jira",
+        "confluence"
+      ],
+      "frameworksUsed": [],
+      "pillars": {
+        "people": 6,
+        "process": 1,
         "platform": 1
       },
       "foundations": {
@@ -4445,6 +4761,59 @@ window.__TEAM_PORTFOLIO_DATA = {
       }
     },
     {
+      "id": "informationssicherheitsprodukte-product-owner",
+      "name": "Informationssicherheitsprodukte – Product Owner",
+      "status": "archiviert",
+      "client": "IT / Datenschutz und Informationssicherheit (anonym)",
+      "start": "2022-02",
+      "end": "2023-04",
+      "confidentiality": "intern",
+      "tags": [
+        "informationssicherheit",
+        "product-ownership",
+        "iso-27001",
+        "tisax",
+        "soc2"
+      ],
+      "description": "# Informationssicherheitsprodukte – Product Owner",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365"
+      ],
+      "frameworksUsed": [
+        "iso-27001",
+        "tisax",
+        "soc2"
+      ],
+      "pillars": {
+        "people": 1,
+        "process": 0,
+        "platform": 1
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        }
+      }
+    },
+    {
       "id": "internationale-grossbank-iso20022",
       "name": "Internationale Großbank ISO20022",
       "status": "archiviert",
@@ -4921,6 +5290,57 @@ window.__TEAM_PORTFOLIO_DATA = {
       "foundations": {
         "aiToolsKnowhow": 34,
         "businessDevelopment": 2
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        }
+      }
+    },
+    {
+      "id": "ki-transformation-konzeptphase-energy",
+      "name": "KI-Transformation Konzeptphase Energy",
+      "status": "archiviert",
+      "client": "Energy (anonym)",
+      "start": "2024-09",
+      "end": "2024-11",
+      "confidentiality": "intern",
+      "tags": [
+        "ki",
+        "transformation",
+        "change-management",
+        "enablement",
+        "energy"
+      ],
+      "description": "# KI-Transformation: Konzeptphase (Energy)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365",
+        "jira",
+        "confluence"
+      ],
+      "frameworksUsed": [],
+      "pillars": {
+        "people": 12,
+        "process": 0,
+        "platform": 1
+      },
+      "foundations": {
+        "aiToolsKnowhow": 14,
+        "businessDevelopment": 0
       },
       "segments": {
         "active": [],
@@ -6083,7 +6503,7 @@ window.__TEAM_PORTFOLIO_DATA = {
       "people": [],
       "toolsUsed": [],
       "frameworksUsed": [
-        "frameworks/agentic-engineering-enablement.md"
+        "../../frameworks/agentic-engineering-enablement.md"
       ],
       "pillars": {
         "people": 30,
@@ -7036,6 +7456,63 @@ window.__TEAM_PORTFOLIO_DATA = {
       }
     },
     {
+      "id": "pmo-pm-it-infrastruktur-einfuhrung-agiler-arbeitsweisen-stadtwerke-leipzig",
+      "name": "PMO & PM – IT-Infrastruktur Einführung agiler Arbeitsweisen (Stadtwerke Leipzig)",
+      "status": "aktiv",
+      "client": "Stadtwerke Leipzig",
+      "start": "2025-05",
+      "end": "null",
+      "confidentiality": "intern",
+      "tags": [
+        "projektmanagement",
+        "agile",
+        "transformation",
+        "energy",
+        "public",
+        "it-infrastruktur"
+      ],
+      "description": "# PMO & PM – IT-Infrastruktur Einführung agiler Arbeitsweisen (Stadtwerke Leipzig)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365",
+        "jira",
+        "confluence",
+        "miro",
+        "topdesk"
+      ],
+      "frameworksUsed": [
+        "scrum",
+        "agile"
+      ],
+      "pillars": {
+        "people": 9,
+        "process": 16,
+        "platform": 11
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        }
+      }
+    },
+    {
       "id": "priorisierungs-und-steuerungsmodell-bitmarck-holding-gmbh",
       "name": "Priorisierungs- und Steuerungsmodell – BITMARCK Holding GmbH",
       "status": "aktiv",
@@ -7355,7 +7832,7 @@ window.__TEAM_PORTFOLIO_DATA = {
       "name": "Prozessautomatisierung via KI – Analysephase",
       "status": "archiviert",
       "client": "MBLD",
-      "start": "2024-06",
+      "start": "2024-03",
       "end": "2024-07",
       "confidentiality": "intern",
       "tags": [
@@ -7369,15 +7846,18 @@ window.__TEAM_PORTFOLIO_DATA = {
         "nina-bernhardt"
       ],
       "toolsUsed": [
+        "ms365",
+        "confluence",
         "miro",
+        "draw.io",
         "bpmn"
       ],
       "frameworksUsed": [
         "bpmn"
       ],
       "pillars": {
-        "people": 1,
-        "process": 20,
+        "people": 2,
+        "process": 23,
         "platform": 1
       },
       "foundations": {
@@ -7685,6 +8165,60 @@ window.__TEAM_PORTFOLIO_DATA = {
           "segment": "Automotive",
           "cluster": "Mobility 1",
           "customer": "Mercedes-Benz AG"
+        }
+      }
+    },
+    {
+      "id": "requirements-engineering-agile-coaching-automotive",
+      "name": "Requirements Engineering & Agile Coaching (Automotive)",
+      "status": "archiviert",
+      "client": "Automotive (anonym)",
+      "start": "2022-06",
+      "end": "2022-12",
+      "confidentiality": "intern",
+      "tags": [
+        "requirements-engineering",
+        "agile-coaching",
+        "automotive",
+        "scrum"
+      ],
+      "description": "# Requirements Engineering & Agile Coaching (Automotive)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "jira",
+        "confluence",
+        "ms365"
+      ],
+      "frameworksUsed": [
+        "requirements-engineering",
+        "scrum",
+        "agile"
+      ],
+      "pillars": {
+        "people": 8,
+        "process": 33,
+        "platform": 1
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
         }
       }
     },
@@ -8084,6 +8618,59 @@ window.__TEAM_PORTFOLIO_DATA = {
         "people": 15,
         "process": 11,
         "platform": 8
+      },
+      "foundations": {
+        "aiToolsKnowhow": 0,
+        "businessDevelopment": 0
+      },
+      "segments": {
+        "active": [],
+        "full": []
+      },
+      "primarySegments": {
+        "active": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        },
+        "full": {
+          "segment": "Unzugeordnet",
+          "cluster": "Ohne Cluster",
+          "customer": ""
+        }
+      }
+    },
+    {
+      "id": "skalierung-it-infrastruktur-pm-requirements-engineering-automotive",
+      "name": "Skalierung IT-Infrastruktur – PM & Requirements Engineering (Automotive)",
+      "status": "archiviert",
+      "client": "Automotive (anonym)",
+      "start": "2023-09",
+      "end": "2024-11",
+      "confidentiality": "intern",
+      "tags": [
+        "requirements-engineering",
+        "projektmanagement",
+        "bpmn",
+        "automotive",
+        "it-infrastruktur",
+        "e-mobility"
+      ],
+      "description": "# Skalierung IT-Infrastruktur – PM & Requirements Engineering (Automotive)",
+      "people": [
+        "jonas-koplin"
+      ],
+      "toolsUsed": [
+        "ms365",
+        "miro"
+      ],
+      "frameworksUsed": [
+        "bpmn"
+      ],
+      "pillars": {
+        "people": 1,
+        "process": 15,
+        "platform": 1
       },
       "foundations": {
         "aiToolsKnowhow": 0,
@@ -8773,6 +9360,7 @@ window.__TEAM_PORTFOLIO_DATA = {
         "alina-feldhaus",
         "benjamin-schlor",
         "johanna-schowe",
+        "jonas-koplin",
         "julius-de-wall",
         "julius-vosberg",
         "maximilian-reff",
@@ -8781,8 +9369,36 @@ window.__TEAM_PORTFOLIO_DATA = {
         "heng-cao",
         "maria-pokrandt"
       ],
-      "count": 10,
+      "count": 11,
       "block": "people"
+    },
+    {
+      "id": "coaching",
+      "name": "coaching",
+      "profileIds": [
+        "alina-feldhaus",
+        "jonas-koplin",
+        "heng-cao",
+        "julius-vosberg",
+        "maximilian-reff",
+        "rachel-dickstein"
+      ],
+      "count": 6,
+      "block": "people"
+    },
+    {
+      "id": "projektmanagement",
+      "name": "projektmanagement",
+      "profileIds": [
+        "johanna-schowe",
+        "jonas-koplin",
+        "julius-vosberg",
+        "maria-pokrandt",
+        "maurice-roth",
+        "maximilian-schulze"
+      ],
+      "count": 6,
+      "block": "platform"
     },
     {
       "id": "stakeholder-management",
@@ -8799,19 +9415,6 @@ window.__TEAM_PORTFOLIO_DATA = {
       "block": "people"
     },
     {
-      "id": "coaching",
-      "name": "coaching",
-      "profileIds": [
-        "alina-feldhaus",
-        "heng-cao",
-        "julius-vosberg",
-        "maximilian-reff",
-        "rachel-dickstein"
-      ],
-      "count": 5,
-      "block": "people"
-    },
-    {
       "id": "digitale-transformation",
       "name": "digitale-transformation",
       "profileIds": [
@@ -8825,17 +9428,29 @@ window.__TEAM_PORTFOLIO_DATA = {
       "block": "platform"
     },
     {
-      "id": "projektmanagement",
-      "name": "projektmanagement",
+      "id": "requirements-engineering",
+      "name": "requirements-engineering",
       "profileIds": [
-        "johanna-schowe",
-        "julius-vosberg",
+        "jonas-koplin",
         "maria-pokrandt",
-        "maurice-roth",
-        "maximilian-schulze"
+        "maximilian-schulze",
+        "nina-bernhardt",
+        "merle-johanna-wehnert"
       ],
       "count": 5,
-      "block": "platform"
+      "block": "process"
+    },
+    {
+      "id": "agile-coaching",
+      "name": "agile-coaching",
+      "profileIds": [
+        "benjamin-schlor",
+        "jonas-koplin",
+        "maximilian-schulze",
+        "nina-bernhardt"
+      ],
+      "count": 4,
+      "block": "people"
     },
     {
       "id": "agile-transformation",
@@ -8845,18 +9460,6 @@ window.__TEAM_PORTFOLIO_DATA = {
         "maria-pokrandt",
         "heng-cao",
         "julius-vosberg"
-      ],
-      "count": 4,
-      "block": "process"
-    },
-    {
-      "id": "requirements-engineering",
-      "name": "requirements-engineering",
-      "profileIds": [
-        "maria-pokrandt",
-        "maximilian-schulze",
-        "nina-bernhardt",
-        "merle-johanna-wehnert"
       ],
       "count": 4,
       "block": "process"
@@ -8889,23 +9492,12 @@ window.__TEAM_PORTFOLIO_DATA = {
       "id": "workshop-facilitation",
       "name": "workshop-facilitation",
       "profileIds": [
-        "maria-pokrandt",
         "jonas-koplin",
+        "maria-pokrandt",
         "julius-vosberg",
         "nina-bernhardt"
       ],
       "count": 4,
-      "block": "people"
-    },
-    {
-      "id": "agile-coaching",
-      "name": "agile-coaching",
-      "profileIds": [
-        "benjamin-schlor",
-        "maximilian-schulze",
-        "nina-bernhardt"
-      ],
-      "count": 3,
       "block": "people"
     },
     {
@@ -8918,6 +9510,17 @@ window.__TEAM_PORTFOLIO_DATA = {
       ],
       "count": 3,
       "block": "platform"
+    },
+    {
+      "id": "bpmn",
+      "name": "bpmn",
+      "profileIds": [
+        "johanna-schowe",
+        "jonas-koplin",
+        "nina-bernhardt"
+      ],
+      "count": 3,
+      "block": "process"
     },
     {
       "id": "business-analyse",
@@ -8974,16 +9577,6 @@ window.__TEAM_PORTFOLIO_DATA = {
       "block": "aiToolsKnowhow"
     },
     {
-      "id": "bpmn",
-      "name": "bpmn",
-      "profileIds": [
-        "johanna-schowe",
-        "nina-bernhardt"
-      ],
-      "count": 2,
-      "block": "process"
-    },
-    {
       "id": "change-leadership",
       "name": "change-leadership",
       "profileIds": [
@@ -8994,11 +9587,41 @@ window.__TEAM_PORTFOLIO_DATA = {
       "block": "people"
     },
     {
+      "id": "moderation",
+      "name": "moderation",
+      "profileIds": [
+        "jonas-koplin",
+        "maximilian-schulze"
+      ],
+      "count": 2,
+      "block": "people"
+    },
+    {
+      "id": "okr",
+      "name": "okr",
+      "profileIds": [
+        "johanna-schowe",
+        "jonas-koplin"
+      ],
+      "count": 2,
+      "block": "platform"
+    },
+    {
       "id": "safe",
       "name": "safe",
       "profileIds": [
         "maximilian-reff",
         "julius-vosberg"
+      ],
+      "count": 2,
+      "block": "process"
+    },
+    {
+      "id": "scrum",
+      "name": "scrum",
+      "profileIds": [
+        "jonas-koplin",
+        "maria-pokrandt"
       ],
       "count": 2,
       "block": "process"
@@ -9249,24 +9872,6 @@ window.__TEAM_PORTFOLIO_DATA = {
       "block": "people"
     },
     {
-      "id": "moderation",
-      "name": "moderation",
-      "profileIds": [
-        "maximilian-schulze"
-      ],
-      "count": 1,
-      "block": "people"
-    },
-    {
-      "id": "okr",
-      "name": "okr",
-      "profileIds": [
-        "johanna-schowe"
-      ],
-      "count": 1,
-      "block": "platform"
-    },
-    {
       "id": "okr-kpi",
       "name": "okr-kpi",
       "profileIds": [
@@ -9442,15 +10047,6 @@ window.__TEAM_PORTFOLIO_DATA = {
       "name": "scaled-agile",
       "profileIds": [
         "maximilian-reff"
-      ],
-      "count": 1,
-      "block": "process"
-    },
-    {
-      "id": "scrum",
-      "name": "scrum",
-      "profileIds": [
-        "maria-pokrandt"
       ],
       "count": 1,
       "block": "process"
@@ -10023,9 +10619,9 @@ window.__TEAM_PORTFOLIO_DATA = {
   ],
   "summaries": {
     "teamSize": 14,
-    "projectCount": 130,
-    "activeProjects": 39,
-    "archivedProjects": 90,
+    "projectCount": 140,
+    "activeProjects": 40,
+    "archivedProjects": 99,
     "skillCount": 147,
     "topSkills": [
       {
@@ -10035,6 +10631,7 @@ window.__TEAM_PORTFOLIO_DATA = {
           "alina-feldhaus",
           "benjamin-schlor",
           "johanna-schowe",
+          "jonas-koplin",
           "julius-de-wall",
           "julius-vosberg",
           "maximilian-reff",
@@ -10043,8 +10640,36 @@ window.__TEAM_PORTFOLIO_DATA = {
           "heng-cao",
           "maria-pokrandt"
         ],
-        "count": 10,
+        "count": 11,
         "block": "people"
+      },
+      {
+        "id": "coaching",
+        "name": "coaching",
+        "profileIds": [
+          "alina-feldhaus",
+          "jonas-koplin",
+          "heng-cao",
+          "julius-vosberg",
+          "maximilian-reff",
+          "rachel-dickstein"
+        ],
+        "count": 6,
+        "block": "people"
+      },
+      {
+        "id": "projektmanagement",
+        "name": "projektmanagement",
+        "profileIds": [
+          "johanna-schowe",
+          "jonas-koplin",
+          "julius-vosberg",
+          "maria-pokrandt",
+          "maurice-roth",
+          "maximilian-schulze"
+        ],
+        "count": 6,
+        "block": "platform"
       },
       {
         "id": "stakeholder-management",
@@ -10061,19 +10686,6 @@ window.__TEAM_PORTFOLIO_DATA = {
         "block": "people"
       },
       {
-        "id": "coaching",
-        "name": "coaching",
-        "profileIds": [
-          "alina-feldhaus",
-          "heng-cao",
-          "julius-vosberg",
-          "maximilian-reff",
-          "rachel-dickstein"
-        ],
-        "count": 5,
-        "block": "people"
-      },
-      {
         "id": "digitale-transformation",
         "name": "digitale-transformation",
         "profileIds": [
@@ -10087,17 +10699,29 @@ window.__TEAM_PORTFOLIO_DATA = {
         "block": "platform"
       },
       {
-        "id": "projektmanagement",
-        "name": "projektmanagement",
+        "id": "requirements-engineering",
+        "name": "requirements-engineering",
         "profileIds": [
-          "johanna-schowe",
-          "julius-vosberg",
+          "jonas-koplin",
           "maria-pokrandt",
-          "maurice-roth",
-          "maximilian-schulze"
+          "maximilian-schulze",
+          "nina-bernhardt",
+          "merle-johanna-wehnert"
         ],
         "count": 5,
-        "block": "platform"
+        "block": "process"
+      },
+      {
+        "id": "agile-coaching",
+        "name": "agile-coaching",
+        "profileIds": [
+          "benjamin-schlor",
+          "jonas-koplin",
+          "maximilian-schulze",
+          "nina-bernhardt"
+        ],
+        "count": 4,
+        "block": "people"
       },
       {
         "id": "agile-transformation",
@@ -10107,18 +10731,6 @@ window.__TEAM_PORTFOLIO_DATA = {
           "maria-pokrandt",
           "heng-cao",
           "julius-vosberg"
-        ],
-        "count": 4,
-        "block": "process"
-      },
-      {
-        "id": "requirements-engineering",
-        "name": "requirements-engineering",
-        "profileIds": [
-          "maria-pokrandt",
-          "maximilian-schulze",
-          "nina-bernhardt",
-          "merle-johanna-wehnert"
         ],
         "count": 4,
         "block": "process"
@@ -10151,23 +10763,12 @@ window.__TEAM_PORTFOLIO_DATA = {
         "id": "workshop-facilitation",
         "name": "workshop-facilitation",
         "profileIds": [
-          "maria-pokrandt",
           "jonas-koplin",
+          "maria-pokrandt",
           "julius-vosberg",
           "nina-bernhardt"
         ],
         "count": 4,
-        "block": "people"
-      },
-      {
-        "id": "agile-coaching",
-        "name": "agile-coaching",
-        "profileIds": [
-          "benjamin-schlor",
-          "maximilian-schulze",
-          "nina-bernhardt"
-        ],
-        "count": 3,
         "block": "people"
       },
       {
@@ -10186,7 +10787,7 @@ window.__TEAM_PORTFOLIO_DATA = {
       "gesamt": [
         {
           "segment": "Unzugeordnet",
-          "count": 66
+          "count": 75
         },
         {
           "segment": "Automotive",
@@ -10202,7 +10803,7 @@ window.__TEAM_PORTFOLIO_DATA = {
         },
         {
           "segment": "Energy",
-          "count": 7
+          "count": 8
         },
         {
           "segment": "Industry",
@@ -10220,7 +10821,7 @@ window.__TEAM_PORTFOLIO_DATA = {
       "aktiv": [
         {
           "segment": "Unzugeordnet",
-          "count": 21
+          "count": 22
         },
         {
           "segment": "Automotive",
@@ -10246,7 +10847,7 @@ window.__TEAM_PORTFOLIO_DATA = {
       "archiviert": [
         {
           "segment": "Unzugeordnet",
-          "count": 45
+          "count": 53
         },
         {
           "segment": "Automotive",
@@ -10262,7 +10863,7 @@ window.__TEAM_PORTFOLIO_DATA = {
         },
         {
           "segment": "Energy",
-          "count": 5
+          "count": 6
         },
         {
           "segment": "Industry",
@@ -10279,30 +10880,30 @@ window.__TEAM_PORTFOLIO_DATA = {
       ]
     },
     "skillBlockSummary": {
-      "people": 50,
-      "process": 37,
-      "platform": 34,
+      "people": 54,
+      "process": 40,
+      "platform": 36,
       "aiToolsKnowhow": 6,
       "businessDevelopment": 15
     },
     "pillarSummary": {
-      "people": 813,
-      "process": 595,
-      "platform": 354
+      "people": 822,
+      "process": 634,
+      "platform": 351
     },
     "foundationSummary": {
-      "aiToolsKnowhow": 590,
+      "aiToolsKnowhow": 594,
       "businessDevelopment": 16
     },
     "segmentSummary": {
       "active": {
         "Energy": {
           "Spezialisten für erneuerbare Energien": 3,
-          "Energy": 2,
+          "Energy": 3,
           "Integrierte Energieversorger": 2
         },
         "Unzugeordnet": {
-          "Ohne Cluster": 66
+          "Ohne Cluster": 75
         },
         "Automotive": {
           "Cluster 2.1": 9,
@@ -10334,11 +10935,11 @@ window.__TEAM_PORTFOLIO_DATA = {
       "full": {
         "Energy": {
           "Spezialisten für erneuerbare Energien": 3,
-          "Energy": 2,
+          "Energy": 3,
           "Integrierte Energieversorger": 2
         },
         "Unzugeordnet": {
-          "Ohne Cluster": 64
+          "Ohne Cluster": 72
         },
         "Automotive": {
           "Cluster 2.1": 9,
@@ -10364,7 +10965,7 @@ window.__TEAM_PORTFOLIO_DATA = {
           "Process Industry": 2
         },
         "New Markets": {
-          "Opportunity Markets": 1
+          "Opportunity Markets": 2
         },
         "Retail & Consumer": {
           "Consumer Goods & Retail": 2
@@ -10372,4 +10973,5 @@ window.__TEAM_PORTFOLIO_DATA = {
       }
     }
   }
-};
+}
+;
